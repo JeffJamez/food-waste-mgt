@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@color/white"
+    android:padding="16dp"
+    android:layout_margin="8dp"
+    android:elevation="2dp">
+
+    <!-- Food Name -->
+    <TextView
+        android:id="@+id/foodNameItem"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Rice and Beans"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/colorPrimary"
+        android:layout_marginBottom="4dp" />
+
+    <!-- Quantity and Location -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="4dp">
+
+        <TextView
+            android:id="@+id/quantityItem"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="5 plates"
+            android:textSize="14sp"
+            android:textColor="@color/black" />
+
+        <TextView
+            android:id="@+id/locationItem"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Westlands, Nairobi"
+            android:textSize="14sp"
+            android:textColor="@color/black"
+            android:gravity="end" />
+
+    </LinearLayout>
+
+    <!-- Donor and Date -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/donorItem"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="By: donor@tupataka.com"
+            android:textSize="12sp"
+            android:textColor="@color/grey" />
+
+        <TextView
+            android:id="@+id/dateItem"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Posted: 2025-01-15"
+            android:textSize="12sp"
+            android:textColor="@color/grey"
+            android:gravity="end" />
+
+    </LinearLayout>
+
+</LinearLayout>
